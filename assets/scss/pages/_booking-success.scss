@@ -1,0 +1,157 @@
+.booking-hero-img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.booking-hero-picture {
+  width: 100%;
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.booking-success {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.booking-success::before,
+.booking-success::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  pointer-events: none;
+}
+// 左側橘色
+.booking-success::before {
+  top: 139px;
+  left: -91px;
+  width: 220px;
+  height: 191px;
+  background-image: url("../images/display.png");
+}
+// 右側綠色
+.booking-success::after {
+  background-image: url("../images/display-2.png");
+  bottom: 0px;
+  right: -252px;
+  width: 459px;
+  height: 452px;
+}
+
+.success-content {
+  margin-left: 17px;
+  margin-right: 17px;
+  position: relative;
+  z-index: 1;
+}
+
+.success-icon {
+  font-size: 80px;
+}
+.success-title {
+  font-size: 36px;
+}
+.success-actions .btn {
+  flex: 1 1 0;
+  font-size: 15px;
+}
+
+@media (min-width: 992px) {
+  .booking-hero .header {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 2;
+  }
+  .booking-hero .header-inner {
+    min-height: 132px;
+  }
+  // 320 × 132 Logo 底板
+  .booking-hero .header-logo-area {
+    position: relative;
+    width: 320px;
+    height: 132px;
+    padding: 0;
+    margin-left: -40px;
+    justify-content: center;
+
+    background-image: url("../images/RoundedRectangle.svg");
+    background-repeat: no-repeat;
+    background-position: left top;
+    background-size: 320px 132px;
+  }
+
+  // 左下方反向圓角
+  .booking-hero .header-logo-area::before {
+    content: "";
+    position: absolute;
+    bottom: -40px;
+    left: 0;
+    width: 40px;
+    height: 40px;
+
+    pointer-events: none;
+
+    background-image: url("../images/Subtract.svg");
+    background-repeat: no-repeat;
+    background-size: 40px 40px;
+  }
+  // 右上方的 40 × 40 反向圓角
+  .booking-hero .header-logo-area::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -40px;
+    width: 40px;
+    height: 40px;
+    pointer-events: none;
+    background-image: url("../images/Subtract.svg");
+    background-repeat: no-repeat;
+    background-size: 40px 40px;
+  }
+  .booking-hero .header-logo {
+    width: 233px;
+  }
+  .booking-hero-img {
+    height: 400px;
+  }
+  //預約表
+
+  .success-card,
+  .booking-info,
+  .success-actions {
+    margin: 0 auto;
+  }
+  .success-content {
+    max-width: 1296px;
+    margin: 0 auto;
+  }
+  .booking-success {
+    &::before {
+      left: 156px;
+    }
+    &::after {
+      width: 539px;
+      height: 530px;
+      right: 200px;
+    }
+  }
+  .success-icon {
+    font-size: 100px;
+  }
+  .success-actions {
+    max-width: 424px;
+  }
+  .success-card {
+    max-width: 966px;
+  }
+  .success-title {
+    font-size: 48px;
+  }
+  .booking-info {
+    max-width: 600px;
+  }
+}

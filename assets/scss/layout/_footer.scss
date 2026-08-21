@@ -1,6 +1,74 @@
 .footer {
-  background-color: $neutral-500;
+  background-image: url("../images/bg-footer-m.png");
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: 375px auto;
 }
-.footer-bottom {
-  border-top: 1px solid $transparent-200;
+.footer-nav-link {
+  color: white;
+}
+
+.footer-logo {
+  max-width: 100%;
+  height: auto;
+}
+.footer-social-link {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  font-size: 23px;
+  color: $brand-green;
+  background-color: white;
+}
+
+.footer-facebook {
+  color: white;
+  width: 40px;
+  height: 40px;
+  font-size: 40px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+@media (min-width: 376px) and (max-width: 991px) {
+  .footer {
+    background-size: 100% auto;
+  }
+}
+
+@media (min-width: 992px) {
+  .footer {
+    min-height: 330px;
+    background-image: url("../images/bg-footer.png");
+    background-position: left bottom;
+    background-repeat: no-repeat;
+    background-size: 60% 330px;
+  }
+  .footer-inner {
+    min-height: 330px;
+  }
+  .footer-facebook {
+    color: $brand-green;
+    &:hover,
+    &:active {
+      color: $brand-green-light;
+    }
+  }
+  .footer-social-link {
+    color: white;
+    background-color: $brand-green;
+    &:hover,
+    &:active {
+      background-color: $brand-green-light;
+    }
+  }
+  .footer-nav-link {
+    color: $brand-gray-500;
+    &:hover {
+      color: $brand-green-light;
+    }
+  }
+  .footer-logo {
+    width: 416px;
+  }
 }

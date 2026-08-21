@@ -1,0 +1,74 @@
+.stepper {
+  width: 100%;
+  max-width: 343px;
+  margin: 0 auto;
+}
+
+.step_circle {
+  width: 40px;
+  height: 40px;
+  background-color: #fff;
+  border: 2px solid $brand-gray-100;
+  color: $brand-green;
+  z-index: 1;
+}
+.step {
+  flex: 1;
+}
+.step_label {
+  color: $brand-gray-100;
+}
+// 連接線
+.step:not(:first-child)::before {
+  content: "";
+  position: absolute;
+  top: 23px;
+  height: 2px;
+  right: 50%;
+  left: -50%;
+  background: $brand-gray-100;
+}
+/* 進行中 / 已完成 */
+.step.is-active .step_circle {
+  background: $brand-green;
+  color: #fff;
+  border-color: $brand-green;
+}
+
+.step.is-active .step_label {
+  color: $brand-gray-500;
+}
+
+.step.is-active:not(:first-child)::before {
+  background: $brand-green;
+}
+.summary-img {
+  display: block;
+  height: auto;
+}
+.property-tag {
+  right: 16px;
+  bottom: 16px;
+}
+.guide-bg {
+  right: 0;
+  top: 0;
+}
+.guide-bg-sm {
+  top: 8px;
+  right: 131px;
+}
+.number,
+.booking-guide-title {
+  font-size: 36px;
+}
+.booking-btn {
+  width: 200px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+@media (min-width: 992px) {
+  .stepper {
+    max-width: 636px;
+  }
+}

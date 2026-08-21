@@ -1,12 +1,9 @@
 body {
-  color: $white;
-  letter-spacing: 0.05em;
+  background-color: #f9f9f9;
 }
-
 .rounded-md {
   border-radius: $radius-md;
 }
-
-.opacity-30 {
-  opacity: 0.3;
+.rounded-24 {
+  border-radius: 24px;
 }
